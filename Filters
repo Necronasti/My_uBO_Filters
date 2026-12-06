@@ -1,13 +1,12 @@
-! Title: Necronasti priv list
 ! Expires: 3 days
 ! Homepage: https://github.com/Necronasti/My_uBO_Filters
+! Title: Necronasti priv list
 1.org##.lg\:pl-128.lg\:bottom-\[250px\].md\:pl-104.md\:bottom-\[230px\].pl-18.z-8.left-\[50\%\].bottom-\[160px\].fixed
 1.org##.lg\:w-\[800px\].lg\:h-\[400px\].md\:w-\[600px\].md\:h-\[300px\].w-\[400px\].h-\[200px\].z-5.left-1\/2.bottom-16.fixed
 1.org##.md\:block.w-full.h-\[4rem\].hidden.z-30.bottom-0.fixed
 1.org##.z-0.left-0.right-0.top-\[-20px\].absolute > div > canvas
 @@||colvk.viki.io^$image,domain=www.viki.com
 @@||litix.io^$xhr,domain=www.viki.com
-dropgalaxy.com##+js(no-fetch-if, /adsbygoogle|doubleclick|mobileoffers|googlesyndication|histats|creativecdn|crwdcntrl|prebid|sync|cloudflareinsights|vlitag|inklinkor|popmonetizer|adsco|blockadsnot|ads|youtube|dubzenom|rum|google-analytics|openx|hazoopso|lijit|4dex/)
 dropgalaxy.com##+js(no-xhr-if, /adsbygoogle|doubleclick|mobileoffers|googlesyndication|histats|creativecdn|crwdcntrl|prebid|sync|cloudflareinsights|vlitag|inklinkor|popmonetizer|adsco|blockadsnot|ads|youtube|dubzenom|rum|google-analytics|openx|hazoopso|lijit|4dex/)
 facebook.com##[role="feed"] span[id] a[href="#"] :matches-css(display: none):remove()
 facebook.com##[role="feed"] span[id] a[href="#"] :matches-css(position: absolute):remove()
@@ -19,11 +18,6 @@ floorworld.floorjansen.com##.post__cover
 forum.mobilism.org###logo_row
 forum.xda-developers.com##.p-body-sidebar
 forum.xda-developers.com##.uix_sidebarNav
-m.youtube.com##:is(ytm-rich-section-renderer,grid-shelf-view-model):has([href^="/shorts/"])
-m.youtube.com##[tab-identifier="FEhistory"] ytm-compact-video-renderer:has(>div>a[href^="/shorts/"])
-m.youtube.com##[tab-title="Shorts"]
-m.youtube.com##ytm-pivot-bar-item-renderer:has(>.pivot-shorts
-m.youtube.com##ytm-search ytm-video-with-context-renderer:has([href^="/shorts/"])
 mikroczat.pl##body > .snowflake
 my.dpd.de###ContentPlaceHolder1_panGreenOptionsHintState1
 mydramalist.com###footer
@@ -47,13 +41,20 @@ old.reddit.com##.stamp.nsfw-stamp
 old.reddit.com##.stamp.spoiler-stamp
 online.mbank.pl##.uurJ0VsweHnbE3V8_FeI
 photos.google.com##.LJzzuc
+pinterest.com##a[href^="/pin/"]:has(video, img[src*="pinimg"])::after:style(width: 100%; height: 100%; position: absolute; top: 0; left: 0; content: '';)
+pinterest.com##a[href^="/pin/"]:has(video, img[src*="pinimg"]):style(position: relative;)
 reddit.com##.user-hover-card
 reddit.com##div[data-testid="user-hover-card"]
 shop.apotheke-b29.de##.message-overlay
 shop.rewe.de##.plrProductGrid__flagship
 start.duckduckgo.com##.button_size-xs__kck8r.button_ghost___IPIW.button_button__GGtY1.header_aiChatButton__e_9yJ
 tiktok.com##+js(json-prune-fetch-response, itemList.[-].aigcLabelType itemList.[-].moderationAigcLabelType, , propsToMatch, /item_list)
+uk.pinterest.com##[data-test-id="more-actions-button"]
+uk.pinterest.com##[data-test-id="quick-save-button"]
+uk.pinterest.com##[data-test-id="share-icon-button"]
 userupload.in##.adb-overlay
+viki.com##[class*="content-rating"]
+viki.com##div[class*="sc-b7fd98ab"]
 www.bing.com###bopblock
 www.bing.com###rfPane
 www.bing.com##.fd-cntnr.ins_exp
@@ -87,6 +88,8 @@ www.flashscore.co.uk##.privacySettings
 www.flashscore.co.uk##.section--nmb.section
 www.flashscore.co.uk##.sportNews.sportName
 www.flashscore.co.uk##a.header__item:nth-of-type(2)
+www.google.com##.cUnQKe
+www.google.com##div:nth-of-type(2) > .C6AK7c > .mXwfNd
 www.huk24.de##.eva_chat_bubble
 www.huk24.de##.eva_chat_bubble_note--shaking.eva_chat_bubble_note
 www.huk24.de##huk-next-best-offer
@@ -101,40 +104,36 @@ www.mediamarkt.de##footer
 www.netflix.com##div.lolomoRow[data-list-context="configbased_cloudpersonalizedgames"]
 www.netflix.com##div.lolomoRow[data-list-context="configbased_mobilepersonalizedgames"]
 www.netflix.com##div.lolomoRow[data-list-context="popularGames"]
+www.shop-apotheke.com##.bg-dark-pressed-brand.w-full.z-10.bottom-0.fixed
 www.tiktok.com##.css-1eo184-DivFooterContainer
 www.twitch.tv###directory-banner
 www.twitch.tv###directory-rectangle
 www.twitch.tv##.channel-info-content > div > div > .kbdfeJ.Layout-sc-1xcs6mc-0
 www.twitch.tv##.tw-root--theme-light.hoAkTp.inWwYB.ScLayoutCssVars-sc-10awzi2-1.Layout-sc-1xcs6mc-0
+www.viki.com##.vmp-center-control > button.vjs-button.vjs-control
+www.viki.com##.vmp-pause-overlay
 www.waze.com##.banner--kuc7e
-www.youtube.com##grid-shelf-view-model.ytd-item-section-renderer.ytGridShelfViewModelHost
-www.youtube.com###guide [title="Shorts"], .ytd-mini-guide-entry-renderer[title="Shorts"]
-www.youtube.com###related :is(ytd-compact-video-renderer,yt-lockup-view-model):has([overlay-style="SHORTS"],[href^="/shorts/"])
-www.youtube.com###secondary
-www.youtube.com##[tab-title="Shorts"]
-www.youtube.com##ytd-browse[page-subtype="subscriptions"] ytd-grid-video-renderer:has([overlay-style="SHORTS"],[href^="/shorts/"])
-www.youtube.com##ytd-browse[page-subtype="subscriptions"] ytd-rich-item-renderer:has([overlay-style="SHORTS"],[href^="/shorts/"])
-www.youtube.com##ytd-browse[page-subtype="subscriptions"] ytd-video-renderer:has([overlay-style="SHORTS"],[href^="/shorts/"])
-www.youtube.com##ytd-item-section-renderer[page-subtype]:has(>#contents>[is-history]>#dismissible>ytd-thumbnail>#thumbnail[href^="/shorts/"])
-www.youtube.com##ytd-reel-shelf-rendere
-www.youtube.com##ytd-search ytd-video-renderer:has([overlay-style="SHORTS"],[href^="/shorts/"])
+wykop.pl###thread-88462515 > .item > footer > .share
 wykop.pl##*:has(> * > a[target="_blank"] > img)
 wykop.pl##+js(nostif, checkador)
 wykop.pl##+js(nostif, ensureCompatibility)
 wykop.pl##.add
+wykop.pl##.blue-color.small.simple.button
 wykop.pl##.good-one
 wykop.pl##.icon-more.icon.dropdown
 wykop.pl##.night.night-mode-switch
+wykop.pl##.share
+wykop.pl##.sidebar > article
 wykop.pl##.thin-scrollbar.content > .selected
 wykop.pl##.toggle-watching
 wykop.pl##.wide-top.tag-top > figure
 wykop.pl##[data-label^="ad:"]
+wykop.pl##^script[data-cfasync="false"][nowprocket]
 wykop.pl##figcaption
 wykop.pl##section.fixed
 wykop.pl##section.link-block:has(li.recommend-label)
 wykop.pl##section.pub-slot-wrapper
 wykop.pl##section.selected:has(> div.content > section.stream.selected-stream)
-youtube.com##[is-shorts]
 zapisz.se##center
 zapisz.se##div.panel-item:nth-of-type(2)
 ||*xmashat.gif
@@ -154,40 +153,3 @@ zapisz.se##div.panel-item:nth-of-type(2)
 ||taboola.com^$domain=dailymail.co.uk
 ||web.static.mmcdn.com/tsdefaultassets/cam_notice_background.jpg$image
 ||www.kleinanzeigen.de/liberty/liberty-js/placeholder-logo.svg$image
-www.youtube.com##.size-default.style-default.force-icon-button.ytd-masthead.style-scope
-www.youtube.com##span.yt-formatted-string.style-scope
-www.youtube.com##grid-shelf-view-model.ytd-item-section-renderer.ytGridShelfViewModelHost
-www.youtube.com##.ytd-watch-info-text.style-scope
-www.youtube.com##.ytp-fullscreen-grid
-www.google.com##.plR5qb
-www.youtube.com##+js(nano-stb, resolve(1), *, 0.001)
-www.youtube.com##+js(set, yt.config_.EXPERIMENT_FLAGS.ab_pl_man, false)
-www.youtube.com##+js(set, yt.config_.EXPERIMENT_FLAGS.web_enable_ab_rsp_cl, false)
-||googlevideo.com/videoplayback$xhr,3p,method=get,domain=www.youtube.com
-www.google.com##.cUnQKe
-www.viki.com##.vmp-center-control > button.vjs-button.vjs-control
-www.viki.com##.vmp-pause-overlay
-viki.com##[class*="content-rating"]
-viki.com##div[class*="sc-b7fd98ab"]
-youtube.com##+js(set, yt.config_.EXPERIMENT_FLAGS.disable_theater_mode, false)
-youtube.com##+js(set, yt.config_.EXPERIMENT_FLAGS.web_watch_eligible_to_switch_to_grid, false)
-youtube.com##+js(set, yt.config_.EXPERIMENT_FLAGS.web_watch_enable_single_column_grid_view, false)
-youtube.com##+js(set, yt.config_.EXPERIMENT_FLAGS.web_fixed_panel_watch_next_grid_swap, false)
-youtube.com##+js(set, yt.config_.EXPERIMENT_FLAGS.web_watch_fixed_default_panels, false)
-youtube.com##+js(set, yt.config_.EXPERIMENT_FLAGS.web_engagement_panel_show_description, false)
-youtube.com##+js(set, yt.config_.EXPERIMENT_FLAGS.web_watch_move_summary_to_sd, false)
-youtube.com##+js(set, yt.config_.EXPERIMENT_FLAGS.web_watch_hero_list, false)
-youtube.com##+js(set, yt.config_.EXPERIMENT_FLAGS.web_watch_split_scroll, false)
-youtube.com##+js(set, yt.config_.EXPERIMENT_FLAGS.web_side_rail_dismissible_panels, false)
-youtube.com##+js(set, yt.config_.EXPERIMENT_FLAGS.kevlar_watch_hide_comments_while_panel_open, false)
-youtube.com##.ytSideRailViewModelHost
-www.google.com##div:nth-of-type(2) > .C6AK7c > .mXwfNd
-www.youtube.com##ytd-button-renderer.ytd-masthead.style-scope
-wykop.pl##.blue-color.small.simple.button
-www.shop-apotheke.com##.bg-dark-pressed-brand.w-full.z-10.bottom-0.fixed
-www.youtube.com##.ytThumbnailOverlayBadgeViewModelLarge.ytThumbnailOverlayBadgeViewModelTopStart.ytThumbnailOverlayBadgeViewModelHost
-wykop.pl##.sidebar > article
-uk.pinterest.com##[data-test-id="quick-save-button"]
-uk.pinterest.com##[data-test-id="share-icon-button"]
-uk.pinterest.com##[data-test-id="more-actions-button"]
-wykop.pl##^script[data-cfasync="false"][nowprocket]
