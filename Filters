@@ -5,8 +5,6 @@
 1.org##.lg\:w-\[800px\].lg\:h-\[400px\].md\:w-\[600px\].md\:h-\[300px\].w-\[400px\].h-\[200px\].z-5.left-1\/2.bottom-16.fixed
 1.org##.md\:block.w-full.h-\[4rem\].hidden.z-30.bottom-0.fixed
 1.org##.z-0.left-0.right-0.top-\[-20px\].absolute > div > canvas
-@@||colvk.viki.io^$image,domain=www.viki.com
-@@||litix.io^$xhr,domain=www.viki.com
 dropgalaxy.com##+js(no-xhr-if, /adsbygoogle|doubleclick|mobileoffers|googlesyndication|histats|creativecdn|crwdcntrl|prebid|sync|cloudflareinsights|vlitag|inklinkor|popmonetizer|adsco|blockadsnot|ads|youtube|dubzenom|rum|google-analytics|openx|hazoopso|lijit|4dex/)
 facebook.com##[role="feed"] span[id] a[href="#"] :matches-css(display: none):remove()
 facebook.com##[role="feed"] span[id] a[href="#"] :matches-css(position: absolute):remove()
