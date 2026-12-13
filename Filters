@@ -158,5 +158,4 @@ www.youtube.com##yt-button-shape
 pinterest.com##[aria-label="Pin card"]:has(span > svg[role="img"][aria-labelledby][width="73px"][height="1.2em"] > use[href^="#"][fill="currentColor"][y="0.95em"])
 pinterest.*##div.marginBottom50_1u.box_k > .xsDirectionRow_k.columnGap0_w.rowGap100_w.Flex_w:upward(div.Masonry__Item_P):style(visibility: hidden !important)
 pinterest.*##[data-grid-item="true"]:has-text(/Sponsored/)
-@@||clsp.viki.com/com.snowplowanalytics.snowplow/$domain=viki.com
-@@||browser-intake-datadoghq.com^$domain=viki.com
+@@||litix.io^$domain=www.viki.com
