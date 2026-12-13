@@ -151,3 +151,12 @@ zapisz.se##div.panel-item:nth-of-type(2)
 ||taboola.com^$domain=dailymail.co.uk
 ||web.static.mmcdn.com/tsdefaultassets/cam_notice_background.jpg$image
 ||www.kleinanzeigen.de/liberty/liberty-js/placeholder-logo.svg$image
+www.youtube.com###secondary-inner
+www.youtube.com###secondary
+www.youtube.com##yt-button-shape
+@@||cdn.privacy-mgmt.com^$script,domain=www.viki.com
+pinterest.com##[aria-label="Pin card"]:has(span > svg[role="img"][aria-labelledby][width="73px"][height="1.2em"] > use[href^="#"][fill="currentColor"][y="0.95em"])
+pinterest.*##div.marginBottom50_1u.box_k > .xsDirectionRow_k.columnGap0_w.rowGap100_w.Flex_w:upward(div.Masonry__Item_P):style(visibility: hidden !important)
+pinterest.*##[data-grid-item="true"]:has-text(/Sponsored/)
+@@||clsp.viki.com/com.snowplowanalytics.snowplow/$domain=viki.com
+@@||browser-intake-datadoghq.com^$domain=viki.com
